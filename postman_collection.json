@@ -1,0 +1,250 @@
+{
+  "info": {
+    "name": "Rayeva AI Module 1 - API Tests",
+    "description": "API test collection for AI Auto-Category & Tag Generator",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Health Check",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5000/health",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5000",
+          "path": ["health"]
+        },
+        "description": "Check if server is running"
+      },
+      "response": []
+    },
+    {
+      "name": "Create Product - Metal Straw",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Reusable Metal Straw\",\n  \"description\": \"Premium stainless steel drinking straw with cleaning brush, eco-friendly alternative to plastic straws\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/products",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5000",
+          "path": ["api", "products"]
+        },
+        "description": "Test Kitchenware category generation"
+      },
+      "response": []
+    },
+    {
+      "name": "Create Product - Bamboo Toothbrush",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Bamboo Toothbrush\",\n  \"description\": \"Eco-friendly bamboo toothbrush with soft biodegradable bristles, compostable handle, vegan friendly\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/products",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5000",
+          "path": ["api", "products"]
+        },
+        "description": "Test Personal Care category generation"
+      },
+      "response": []
+    },
+    {
+      "name": "Create Product - Cotton Tote Bag",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Organic Cotton Tote Bag\",\n  \"description\": \"100% organic cotton reusable shopping bag, plastic-free, perfect for groceries and everyday use\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/products",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5000",
+          "path": ["api", "products"]
+        },
+        "description": "Test Packaging category generation"
+      },
+      "response": []
+    },
+    {
+      "name": "Create Product - Recycled Notebook",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Recycled Paper Notebook\",\n  \"description\": \"A5 notebook made from 100% recycled paper with biodegradable cover, perfect for office and school use\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/products",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5000",
+          "path": ["api", "products"]
+        },
+        "description": "Test Office Supplies category generation"
+      },
+      "response": []
+    },
+    {
+      "name": "Create Product - Cotton Tshirt",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Organic Cotton T-Shirt\",\n  \"description\": \"100% organic cotton t-shirt with vegan dyes and plastic-free packaging, comfortable and sustainable\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/products",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5000",
+          "path": ["api", "products"]
+        },
+        "description": "Test Apparel category generation"
+      },
+      "response": []
+    },
+    {
+      "name": "Create Product - Beeswax Wraps",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Beeswax Food Wraps\",\n  \"description\": \"Reusable beeswax wraps for food storage, plastic-free alternative to cling film, washable and reusable\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/products",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5000",
+          "path": ["api", "products"]
+        },
+        "description": "Test Home Essentials category generation"
+      },
+      "response": []
+    },
+    {
+      "name": "Error Test - Missing Name",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"description\": \"Some description without name\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/products",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5000",
+          "path": ["api", "products"]
+        },
+        "description": "Test error handling - missing name field"
+      },
+      "response": []
+    },
+    {
+      "name": "Error Test - Missing Description",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Product Name\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/products",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5000",
+          "path": ["api", "products"]
+        },
+        "description": "Test error handling - missing description field"
+      },
+      "response": []
+    },
+    {
+      "name": "Error Test - Empty Payload",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{}"
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/products",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5000",
+          "path": ["api", "products"]
+        },
+        "description": "Test error handling - empty payload"
+      },
+      "response": []
+    }
+  ]
+}
